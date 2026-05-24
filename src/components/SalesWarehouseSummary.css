@@ -1,0 +1,341 @@
+/* Sales and warehouse summary cards. */
+
+.dashboard-page .sales-warehouse {
+  width: 100%;
+  gap: 18px;
+}
+
+.dashboard-page .sales-month-card {
+  height: 153px;
+  border-radius: 11px;
+  padding: 17px 11px 11px;
+}
+
+.dashboard-page .sales-month-card p {
+  margin-bottom: 14px;
+  font-size: 10px;
+  line-height: 12px;
+}
+
+.dashboard-page .sales-month-card strong {
+  font-size: 34px;
+  line-height: 36px;
+}
+
+.dashboard-page .sales-month-card > span {
+  margin-top: 0;
+  font-size: 9px;
+  line-height: 11px;
+}
+
+.dashboard-page .sales-plan-box {
+  margin-top: auto;
+}
+
+.dashboard-page .sales-plan-box span,
+.dashboard-page .sales-plan em,
+.dashboard-page .sales-plan b {
+  font-size: 10px;
+  line-height: 12px;
+}
+
+.dashboard-page .sales-plan-box span {
+  margin-bottom: 6px;
+}
+
+.dashboard-page .sales-month-card p,
+.dashboard-page .sales-month-card > span,
+.dashboard-page .sales-plan-box span {
+  font-family: var(--family-text, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 12px;
+  letter-spacing: 0;
+}
+
+.dashboard-page .sales-month-card strong {
+  font-family: var(--fontFamily-display, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-size: 42px;
+  line-height: 44px;
+  letter-spacing: 0;
+}
+
+.dashboard-page .sales-plan em,
+.dashboard-page .sales-plan b {
+  font-family: var(--fontFamily-display, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: 0;
+}
+
+.dashboard-page .sales-progress {
+  height: 4px;
+  margin-top: 6px;
+}
+
+.dashboard-page .warehouse-card {
+  display: flex;
+  flex-direction: column;
+  height: 136px;
+  border-radius: 16px;
+  padding: 12px 12px 10px;
+}
+
+.dashboard-page .warehouse-row + .warehouse-row {
+  margin-top: 8px;
+}
+
+.dashboard-page .warehouse-row span,
+.dashboard-page .warehouse-row em {
+  font-size: 11px;
+  line-height: 13px;
+}
+
+.dashboard-page .warehouse-row strong {
+  margin-top: 4px;
+  font-size: 16px;
+  line-height: 18px;
+}
+
+.dashboard-page .warehouse-actions {
+  gap: 7px;
+  margin-top: auto;
+}
+
+.dashboard-page .warehouse-actions button {
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  color: #8b949f;
+}
+
+.dashboard-page .warehouse-actions svg {
+  width: 14px;
+  height: 14px;
+}
+
+.dashboard-page .sales-month-card p,
+.dashboard-page .sales-month-card > span,
+.dashboard-page .sales-plan-box span {
+  font-family: var(--family-text, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 12px;
+  letter-spacing: 0;
+}
+
+.dashboard-page .sales-month-card strong {
+  font-family: var(--fontFamily-display, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 36px;
+  letter-spacing: 0;
+}
+
+.dashboard-page .sales-plan em,
+.dashboard-page .sales-plan b {
+  font-family: var(--fontFamily-display, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 0;
+}
+
+.sales-warehouse {
+  display: grid;
+  width: 1238px;
+  gap: 72px;
+}
+
+.sales-month-card,
+.warehouse-card {
+  border-radius: 43px;
+}
+
+.sales-month-card {
+  display: flex;
+  flex-direction: column;
+  height: 624px;
+  color: #ffffff;
+  background: #2c2c2e;
+  padding: 66px 43px 43px;
+}
+
+.sales-month-card p {
+  margin: 0 0 75px;
+  color: #aeb6c1;
+  font-size: 42px;
+  line-height: 1;
+}
+
+.sales-month-card strong {
+  display: block;
+  color: #ffffff;
+  font-size: 180px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1;
+}
+
+.sales-month-card > span {
+  display: block;
+  margin-top: 11px;
+  color: #AAB4BC;
+  font-size: 1px;
+  line-height: 1.1;
+}
+
+.sales-plan-box {
+  margin-top: auto;
+}
+
+.sales-plan-box span,
+.sales-plan em,
+.sales-plan b {
+  display: block;
+  color: #ffffff;
+  font-size: 42px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.sales-plan-box span {
+  margin-bottom: 38px;
+}
+
+.sales-plan {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.sales-progress {
+  height: 11px;
+  margin-top: 28px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.warehouse-card {
+  height: 531px;
+  background: #ffffff;
+  padding: 51px 43px 43px;
+}
+
+.warehouse-row {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.warehouse-row + .warehouse-row {
+  margin-top: 57px;
+}
+
+.warehouse-row span {
+  display: block;
+  color: #aeb8c4;
+  font-size: 42px;
+  line-height: 1;
+}
+
+.warehouse-row strong {
+  display: block;
+  margin-top: 29px;
+  color: #343940;
+  font-size: 58px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.warehouse-row strong.ready {
+  color: #20c958;
+}
+
+.warehouse-row strong.cash {
+  color: #5956e9;
+}
+
+.warehouse-row em {
+  color: #343940;
+  font-size: 42px;
+  font-style: normal;
+  line-height: 1.1;
+}
+
+.warehouse-actions {
+  display: flex;
+  gap: 29px;
+  margin-top: 62px;
+}
+
+.warehouse-actions button {
+  display: grid;
+  width: 86px;
+  height: 86px;
+  place-items: center;
+  border-radius: 24px;
+  color: #8b949f;
+  background: #f1f2f4;
+  padding: 0;
+}
+
+.warehouse-actions button:hover {
+  background: #e4e7eb;
+  color: #69737e;
+}
+
+.warehouse-actions svg {
+  width: 58px;
+  height: 58px;
+}
+
+.dashboard-page .warehouse-card .warehouse-row em {
+  color: #3b3f44 !important;
+  font-size: 9px !important;
+  line-height: 11px !important;
+  font-weight: 400 !important;
+}
+
+@media (max-width: 1180px) {
+  .dashboard-page .sales-warehouse {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .dashboard-page .sales-month-card,
+  .dashboard-page .warehouse-card {
+    height: 150px;
+  }
+}
+
+@media (max-width: 620px) {
+  .dashboard-page .sales-warehouse {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .dashboard-page .sales-month-card,
+  .dashboard-page .warehouse-card {
+    height: 138px;
+    border-radius: 12px;
+    padding: 12px 10px 10px;
+  }
+
+  .dashboard-page .sales-month-card strong {
+    font-size: 28px;
+    line-height: 30px;
+  }
+
+  .dashboard-page .warehouse-row {
+    gap: 12px;
+  }
+
+  .dashboard-page .warehouse-row + .warehouse-row {
+    margin-top: 6px;
+  }
+}

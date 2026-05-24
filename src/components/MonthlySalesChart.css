@@ -1,0 +1,203 @@
+/* Monthly sales chart card. */
+
+.dashboard-page .monthly-chart-card {
+  grid-column: auto;
+  width: 100%;
+  height: 300px;
+  border-radius: 9px;
+  padding: 10px 12px 8px;
+}
+
+.dashboard-page .monthly-summary-tile {
+  height: 58px;
+}
+
+.dashboard-page .monthly-summary-tile strong {
+  font-size: 22px;
+  line-height: 24px;
+}
+
+.dashboard-page .monthly-summary-tile em {
+  color: #3b3f44;
+  font-size: 10px;
+  line-height: 12px;
+}
+
+.dashboard-page .monthly-chart {
+  height: 225px;
+}
+
+.dashboard-page .metric-box strong,
+.dashboard-page .metric-box em,
+.dashboard-page .client-city-value strong,
+.dashboard-page .client-city-value em,
+.dashboard-page .monthly-summary-tile strong,
+.dashboard-page .monthly-summary-tile em,
+.dashboard-page .sales-month-card strong,
+.dashboard-page .sales-month-card > span,
+.dashboard-page .sales-plan em,
+.dashboard-page .sales-plan b,
+.dashboard-page .warehouse-row strong,
+.dashboard-page .warehouse-row em {
+  font-family: var(--fontFamily-display, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0;
+}
+
+.monthly-chart-card {
+  grid-column: 1 / -1;
+  width: 1322px;
+  height: 357px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 12px 12px 10px;
+}
+
+.monthly-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 7px;
+}
+
+.monthly-summary-tile {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  grid-template-rows: 18px 24px;
+  align-items: start;
+  height: 58px;
+  border-radius: 8px;
+  background: #f6f6f6;
+  padding: 7px 10px;
+}
+
+.monthly-summary-tile span {
+  display: block;
+  color: #8b96a2;
+  font-size: 12px;
+  line-height: 1.1;
+}
+
+.monthly-summary-tile strong {
+  display: block;
+  margin-top: 2px;
+  color: #07090d;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.monthly-summary-tile i {
+  position: absolute;
+  top: 16px;
+  right: 10px;
+  width: 17px;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--tile-color);
+}
+
+.monthly-summary-tile em {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: end;
+  justify-self: end;
+  color: #3b3f44;
+  font-size: 10px;
+  font-style: normal;
+  line-height: 12px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.monthly-summary-tile.current {
+  --tile-color: #087cff;
+}
+
+.monthly-summary-tile.previous {
+  --tile-color: #f2b600;
+}
+
+.monthly-summary-tile.returns {
+  --tile-color: #ff3838;
+}
+
+.monthly-chart {
+  display: block;
+  width: 100%;
+  height: 276px;
+  overflow: visible;
+}
+
+.chart-axis-label,
+.chart-date-label {
+  fill: #8b96a2;
+  font-size: 12px;
+}
+
+.chart-date-label {
+  text-anchor: middle;
+}
+
+.chart-top-line {
+  stroke: #e7e7e7;
+  stroke-width: 1;
+}
+
+.chart-grid-line {
+  stroke: #e7e7e7;
+  stroke-width: 1;
+}
+
+.dashboard-page .monthly-summary .monthly-summary-tile em {
+  color: #3b3f44 !important;
+  font-size: 9px !important;
+  line-height: 11px !important;
+  font-weight: 400 !important;
+}
+
+@media (max-width: 900px) {
+  .dashboard-page .monthly-chart-card {
+    height: 280px;
+  }
+
+  .dashboard-page .monthly-chart {
+    height: 205px;
+  }
+}
+
+@media (max-width: 620px) {
+  .dashboard-page .monthly-chart-card {
+    height: 320px;
+    padding: 8px;
+  }
+
+  .monthly-summary {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .dashboard-page .monthly-summary-tile,
+  .monthly-summary-tile {
+    height: 46px;
+  }
+
+  .dashboard-page .monthly-summary-tile strong,
+  .monthly-summary-tile strong {
+    font-size: 16px;
+    line-height: 18px;
+  }
+
+  .monthly-summary-tile span {
+    font-size: 10px;
+  }
+
+  .dashboard-page .monthly-chart {
+    height: 168px;
+  }
+}

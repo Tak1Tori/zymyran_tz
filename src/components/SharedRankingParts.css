@@ -1,0 +1,510 @@
+/* Shared ranking primitives: cards, tabs, metrics, sort popover, empty states. */
+
+.dashboard-tabs button:hover,
+.ranking-tab:hover,
+.reset-button:hover {
+  color: #30343b;
+}
+
+.dashboard-page .ranking-card {
+  width: 100%;
+  min-width: 0;
+  height: 533px;
+  border-radius: var(--size-borderRadius-medium, 16px);
+}
+
+.dashboard-page .metric-box em {
+  font-size: 9px;
+}
+
+.dashboard-page .metric-box span,
+.dashboard-page .plan-status {
+  font-size: 10px;
+}
+
+.dashboard-page .progress-flag {
+  min-width: 16px;
+  height: 9px;
+  font-size: 7px;
+  line-height: 9px;
+}
+
+.preview-page {
+  display: grid;
+  grid-template-columns: 526px 554px 637px 577px;
+  align-items: start;
+  justify-content: center;
+  gap: 44px;
+  min-height: 100vh;
+  padding: 45px 48px;
+  background: #424242;
+}
+
+.ranking-card {
+  width: 531px;
+  height: 533px;
+  overflow: hidden;
+  border-radius: var(--size-borderRadius-medium, 16px);
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  opacity: 1;
+}
+
+.ranking-tabs {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  align-items: end;
+  height: 44px;
+  border-bottom: 1px solid #e8e8e8;
+  padding: 0 12px;
+}
+
+.ranking-tab {
+  position: relative;
+  height: 44px;
+  padding: 0 0;
+  margin-right: 28px;
+  color: #8a919c;
+  font-size: 14px;
+  line-height: 44px;
+  white-space: nowrap;
+}
+
+.ranking-tab.active {
+  color: #30343b;
+}
+
+.ranking-tab.active::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: #138dff;
+}
+
+.reset-button {
+  justify-self: end;
+  height: 44px;
+  color: #8a919c;
+  font-size: 14px;
+}
+
+.sort-control {
+  position: relative;
+  justify-self: end;
+  align-self: center;
+  width: 32px;
+  height: 32px;
+}
+
+.sort-button {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  gap: var(--size-gap-small, 8px);
+  border-radius: var(--size-borderRadius-small, 8px);
+  color: #30343b;
+  background: transparent;
+  padding: var(--size-padding-small, 8px);
+  opacity: 1;
+}
+
+.sort-button svg {
+  width: 16px;
+  height: 16px;
+  opacity: 1;
+}
+
+.sort-control:hover .sort-button,
+.sort-control.open .sort-button {
+  background: #f4f4f4;
+}
+
+.sort-button:hover {
+  background: #eceef1;
+}
+
+.sort-popover {
+  position: absolute;
+  top: 36px;
+  right: -1px;
+  width: 183px;
+  height: 72px;
+  overflow: hidden;
+  display: grid;
+  gap: 0;
+  border-right: 1px solid var(--border-default, #e8e8e8);
+  border-radius: var(--size-borderRadius-medium, 16px);
+  background: #ffffff;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.22);
+  opacity: 1;
+}
+
+.sort-option {
+  display: grid;
+  grid-template-columns: 20px 1fr 20px;
+  align-items: center;
+  width: 183px;
+  height: 36px;
+  gap: 4px;
+  border-radius: var(--size-borderRadius-small, 8px);
+  color: #3f444b;
+  padding: 8px 6px;
+  text-align: left;
+  opacity: 1;
+}
+
+.sort-option:hover {
+  background: #f7f7f7;
+}
+
+.sort-option span {
+  width: 105px;
+  height: 16px;
+  padding-right: 2px;
+  padding-left: 4px;
+  overflow: hidden;
+  font-size: 12px;
+  line-height: 16px;
+  opacity: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sort-option-icon {
+  width: 20px;
+  height: 20px;
+  opacity: 1;
+}
+
+.sort-check {
+  width: 20px;
+  height: 20px;
+  color: #007aff;
+  opacity: 1;
+  transform: translateX(-4px);
+}
+
+.ranking-content {
+  height: calc(100% - 44px);
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd2da transparent;
+}
+
+.empty-state-wrap {
+  position: relative;
+  min-height: 48px;
+  margin: 10px 12px 0;
+}
+
+.empty-state {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  gap: 14px;
+  border-radius: 7px;
+  background: #f5f5f5;
+  padding: 8px 11px;
+}
+
+.empty-state-icon {
+  display: grid;
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  border-radius: 50%;
+  color: #ffffff;
+  background: #87929b;
+  font-size: 12px;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 20px;
+}
+
+.empty-state strong {
+  display: block;
+  color: #30343b;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.empty-state span {
+  display: block;
+  margin-top: 2px;
+  overflow: hidden;
+  color: #87929b;
+  font-size: 11px;
+  line-height: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.empty-state .empty-state-icon {
+  display: grid;
+  margin-top: 0;
+  overflow: visible;
+  color: #ffffff;
+  font-size: 13px;
+  line-height: 20px;
+  text-overflow: clip;
+}
+
+.empty-state-placeholder {
+  position: absolute;
+  top: 8px;
+  left: 53%;
+  width: 76px;
+  height: 76px;
+  border: 2px dashed #505050;
+}
+
+.empty-state-wrap:has(.empty-state-placeholder) {
+  min-height: 118px;
+}
+
+.ranking-row {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 1px 1px rgba(16, 24, 40, 0.04);
+}
+
+.metric-box {
+  min-width: 0;
+  height: 40px;
+  border-radius: 6px;
+  background: #f5f5f5;
+  padding: 5px 8px;
+}
+
+.metric-box > span,
+.metric-label {
+  display: block;
+  overflow: hidden;
+  color: #98a0aa;
+  font-size: 12px;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.metric-box strong {
+  display: block;
+  margin-top: 3px;
+  overflow: hidden;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.positive {
+  color: #19c35b;
+}
+
+.negative {
+  color: #ff2b24;
+}
+
+.neutral {
+  color: #30343b;
+}
+
+.metric-box em {
+  color: #30343b;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.progress-line {
+  position: absolute;
+  right: 8px;
+  bottom: 6px;
+  left: 8px;
+  height: 10px;
+}
+
+.progress-track {
+  position: relative;
+  height: 4px;
+  margin-top: 5px;
+  border-radius: 999px;
+  background: #e6e6e6;
+}
+
+.progress-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: 999px;
+  background: #0b91ff;
+}
+
+.progress-flag {
+  position: absolute;
+  bottom: 3px;
+  min-width: 18px;
+  height: 10px;
+  transform: translateX(-50%);
+  border-radius: 2px;
+  color: #ffffff;
+  background: #0b91ff;
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 10px;
+  text-align: center;
+}
+
+.progress-marker {
+  position: absolute;
+  top: -5px;
+  left: 65%;
+  width: 4px;
+  height: 7px;
+  border-left: 1px solid #9da4ad;
+  background: none;
+}
+
+.progress-marker::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 1px;
+  width: 4px;
+  height: 3px;
+  background: #9da4ad;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.avatar {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #eef1f4;
+}
+
+.avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 58% 48%;
+}
+
+.avatar::before {
+  display: none;
+  content: "";
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  left: 4px;
+  height: 15px;
+  border-radius: 3px;
+  background: rgba(28, 42, 50, 0.34);
+}
+
+.avatar-screen {
+  position: absolute;
+  top: 8px;
+  left: 4px;
+  width: 19px;
+  height: 15px;
+  border-radius: 2px;
+  background: #f4f7f9;
+  box-shadow: 20px 3px 0 rgba(240, 244, 247, 0.8);
+}
+
+.avatar-head {
+  position: absolute;
+  top: 12px;
+  left: 23px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d5a580;
+}
+
+.avatar-body {
+  position: absolute;
+  right: 12px;
+  bottom: 8px;
+  width: 18px;
+  height: 22px;
+  transform: rotate(-14deg);
+  border-radius: 8px 8px 3px 3px;
+  background: #1f2f3a;
+}
+
+.play-button {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border-radius: 50%;
+  color: #8f99a4;
+  background: #f1f2f4;
+}
+
+.play-button:hover {
+  background: #e4e7eb;
+  color: #6f7984;
+}
+
+@media (max-width: 900px) {
+  .dashboard-page .ranking-card,
+  .ranking-card {
+    width: 100%;
+    height: min(533px, 72vh);
+  }
+
+  .sort-popover {
+    right: 0;
+  }
+}
+
+@media (max-width: 620px) {
+  .dashboard-page .ranking-card,
+  .ranking-card {
+    height: 520px;
+    border-radius: 12px;
+  }
+
+  .ranking-tab {
+    margin-right: 0;
+    font-size: 12px;
+  }
+
+  .empty-state {
+    gap: 10px;
+  }
+
+  .empty-state strong {
+    font-size: 13px;
+  }
+
+  .empty-state span {
+    font-size: 10px;
+  }
+
+  .empty-state-placeholder {
+    left: auto;
+    right: 18px;
+    width: 58px;
+    height: 58px;
+  }
+}

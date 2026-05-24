@@ -1,0 +1,365 @@
+/* Top channels and top managers card. */
+
+.top-channels-managers-card {
+  width: 620px;
+  height: 533px;
+  border-radius: var(--size-borderRadius-medium, 16px);
+  opacity: 1;
+}
+
+.top-channels-managers-card .tabGroup {
+  width: 230px;
+}
+
+.top-channels-managers-card .reset-button {
+  display: grid;
+  justify-self: end;
+  width: max-content;
+  min-width: 72px;
+  height: 24px;
+  place-items: center;
+  gap: var(--size-gap-xSmall, 4px);
+  border-radius: var(--size-borderRadius-xSmall, 4px);
+  padding-top: var(--size-padding-xSmall, 4px);
+  padding-right: 2px;
+  padding-bottom: var(--size-padding-xSmall, 4px);
+  padding-left: 2px;
+  opacity: 1;
+  color: #8a919c;
+  font-family: var(--family-text, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-style: normal;
+  font-size: var(--typography-fontSize-xSmall, 12px);
+  line-height: var(--typography-lineHeight-xSmall, 16px);
+  letter-spacing: 0;
+}
+
+.top-channels-managers-card .reset-button span {
+  display: block;
+  width: max-content;
+  min-width: 56px;
+  height: 16px;
+  opacity: 1;
+  font-family: var(--family-text, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-style: normal;
+  font-size: var(--typography-fontSize-xSmall, 12px);
+  line-height: var(--typography-lineHeight-xSmall, 16px);
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.channels-list {
+  padding: 13px 12px 18px;
+}
+
+.city-group + .city-group {
+  margin-top: 12px;
+}
+
+.city-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 23px;
+  color: #8b929c;
+  padding: 0;
+  text-align: left;
+}
+
+.city-header:hover {
+  color: #59616c;
+}
+
+.city-header div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  color: #313640;
+}
+
+.city-header h2 {
+  margin: 0;
+  overflow: hidden;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.city-header span {
+  font-size: 12px;
+}
+
+.city-items {
+  display: grid;
+  gap: 7px;
+  margin-top: 9px;
+}
+
+.top-channels-managers-card .card {
+  position: relative;
+  overflow: hidden;
+  width: min(596px, 100%);
+  height: 98px;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 1px 1px rgba(16, 24, 40, 0.04);
+  opacity: 1;
+}
+
+.row-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 22px;
+}
+
+.top-channels-managers-card .card .row-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(596px, 100%);
+  height: 26px;
+  gap: 12px;
+  border-bottom: 1px solid var(--border-default, #e8e8e8);
+  opacity: 1;
+  padding: 0 8px;
+}
+
+.row-title h3,
+.manager-info h3 {
+  margin: 0;
+  color: #333840;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.1;
+}
+
+.shipment-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 126px;
+  height: 22px;
+  color: #8b929c;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.shipment-button:hover {
+  border-radius: 7px;
+  background: #f0f2f4;
+}
+
+.shipment-button b {
+  display: grid;
+  width: 16px;
+  height: 16px;
+  place-items: center;
+  border-radius: 50%;
+  color: #9098a3;
+  background: #eef0f2;
+  font-size: 11px;
+}
+
+.top-channels-managers-card .card .channel-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 190px);
+  width: min(596px, 100%);
+  height: 50px;
+  gap: 4px;
+  margin-top: 0;
+  padding-top: 8px;
+  padding-right: 8px;
+  padding-left: 8px;
+  opacity: 1;
+}
+
+.manager-metrics {
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.top-channels-managers-card .card .metric-box {
+  width: 190px;
+  height: 42px;
+  gap: 10px;
+  border-radius: var(--size-borderRadius-xSmall, 4px);
+  padding: 4px 8px;
+  opacity: 1;
+}
+
+.top-channels-managers-card .card .metric-box > span,
+.top-channels-managers-card .card .metric-label {
+  font-family: var(--family-text, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 12px;
+  letter-spacing: 0;
+  vertical-align: middle;
+}
+
+.top-channels-managers-card .card .metric-box strong,
+.top-channels-managers-card .card .metric-box strong span {
+  font-family: var(--family-text, Inter, "Segoe UI", Roboto, Arial, sans-serif);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0;
+  vertical-align: middle;
+}
+
+.dashboard-page .top-channels-managers-card .card,
+.dashboard-page .top-channels-managers-card .card .row-title,
+.dashboard-page .top-channels-managers-card .card .channel-metrics {
+  width: 100%;
+}
+
+.dashboard-page .top-channels-managers-card .card .channel-metrics {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  padding-right: 6px;
+  padding-left: 6px;
+}
+
+.dashboard-page .top-channels-managers-card .card .metric-box {
+  width: auto;
+  min-width: 0;
+  padding-right: 6px;
+  padding-left: 6px;
+}
+
+.dashboard-page .top-channels-managers-card .card .metric-box > span,
+.dashboard-page .top-channels-managers-card .card .metric-label {
+  overflow: hidden;
+  font-size: 11px;
+  line-height: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dashboard-page .top-channels-managers-card .card .metric-box strong,
+.dashboard-page .top-channels-managers-card .card .metric-box strong span {
+  overflow: hidden;
+  font-size: 13px;
+  line-height: 15px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dashboard-page .top-channels-managers-card .card .plan-status {
+  display: inline;
+  max-width: 100%;
+  margin-right: 0;
+  overflow: hidden;
+  font-size: 11px;
+  line-height: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #39c86a;
+}
+
+.manager-metrics .metric-box {
+  height: 45px;
+  padding-top: 6px;
+}
+
+.manager-metrics .metric-box strong {
+  font-size: 16px;
+}
+
+.manager-row {
+  min-height: 134px;
+  padding: 8px 7px 0;
+}
+
+.manager-main {
+  display: grid;
+  grid-template-columns: 50px 1fr 26px;
+  align-items: center;
+  gap: 9px;
+}
+
+.manager-info {
+  min-width: 0;
+}
+
+.manager-info span {
+  display: block;
+  margin-top: 4px;
+  overflow: hidden;
+  color: #98a0aa;
+  font-size: 12px;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 620px) {
+  .top-channels-managers-card .tabs {
+    padding: 0 8px;
+  }
+
+  .top-channels-managers-card .tabGroup {
+    width: min(220px, calc(100% - 64px));
+    gap: 8px;
+  }
+
+  .top-channels-managers-card .tabGroup .ranking-tab {
+    min-width: 76px;
+  }
+
+  .top-channels-managers-card .tabGroup .ranking-tab span {
+    min-width: 76px;
+    max-width: 96px;
+  }
+
+  .top-channels-managers-card .reset-button {
+    min-width: 56px;
+  }
+
+  .top-channels-managers-card .reset-button span {
+    min-width: 48px;
+    font-size: 11px;
+  }
+
+  .channels-list,
+  .managers-list {
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+
+  .row-title h3,
+  .manager-info h3,
+  .city-header h2 {
+    font-size: 14px;
+  }
+
+  .shipment-button {
+    min-width: 104px;
+    font-size: 11px;
+  }
+
+  .top-channels-managers-card .card .metric-box > span,
+  .top-channels-managers-card .card .metric-label {
+    font-size: 10px;
+  }
+
+  .dashboard-page .top-channels-managers-card .card .metric-box strong,
+  .dashboard-page .top-channels-managers-card .card .metric-box strong span {
+    font-size: 11px;
+  }
+}
